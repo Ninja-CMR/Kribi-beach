@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --color-turquoise: #00CED1;
+  --color-sandy-yellow: #F4A460;
+  --color-mint-green: #98FB98;
+  --color-coral: #FF6F61;
+  --color-off-white: #F8F8F8;
+
+  --font-display: "Montserrat", sans-serif;
+  --font-body: "Lato", sans-serif;
+}
+
+@layer base {
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-bold;
+  }
+  
+  body {
+    @apply font-body bg-off-white;
+  }
+}
+
+.parallax {
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.btn-primary {
+  @apply px-8 py-3 bg-turquoise text-white rounded-full font-bold hover:bg-turquoise/90 transition-all transform hover:scale-105 active:scale-95 shadow-lg;
+}
+
+.btn-secondary {
+  @apply px-8 py-3 bg-coral text-white rounded-full font-bold hover:bg-coral/90 transition-all transform hover:scale-105 active:scale-95 shadow-lg;
+}
+
+.glass-card {
+  @apply bg-white/70 backdrop-blur-md border border-white/20 rounded-2xl shadow-xl;
+}
